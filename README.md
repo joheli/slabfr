@@ -4,6 +4,9 @@
 
 [english](README_en.md)
 
+> [!NOTE]
+> Dieses Programm wurde in einem jüngst veröffentlichten [Artikel](https://link.springer.com/article/10.1186/s13756-026-01806-8) verwendet!
+
 `slabfr` ist ein einfaches Abfrageprogramm für das Laborinformationssystem [Swisslab](https://www.nexus-swisslab.de). Folgende Eigenschaften unterscheiden es von den Swisslab-eigenen Abfragewerkzeugen:
 
   * möglicher zeitgesteuerter und automatisierter Einsatz
