@@ -4,6 +4,9 @@
 
 [deutsch](README.md)
 
+> [!NOTE]
+> This tool is featured in a recent [peer reviewed publication](https://link.springer.com/article/10.1186/s13756-026-01806-8)!
+
 `slabfr` is a simple query tool for the laboratory information system [Swisslab](https://www.nexus-swisslab.de). The following features distinguish it from proprietary solutions by Swisslab:
 
   * possible scheduled and automated use
